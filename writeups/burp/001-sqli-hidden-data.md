@@ -21,10 +21,10 @@ Payload final en el parámetro de categoría: `'+OR+1=1--`
 Resultado: se listan todos los productos, incluidos los marcados como no visibles. Lab resuelto.
 
 ## Causa raíz
-_(Lo lleno yo con mis palabras, tras la explicación de la semana.)_
-
+En la consulta de URL, es posible ingresar código SQL directo 
 ## Cómo se corrige
-_(Lo lleno yo con mis palabras, tras la explicación de la semana.)_
+
+Hacer que la información viaje como dato y no como instrucción
 
 ## Qué aprendí
 Entender *por qué* funciona (la comilla cierra la cadena, `--` comenta, `OR 1=1` fuerza TRUE) vale más que copiar el payload. Puedo explicarlo paso a paso sin inferir nada, que es justo lo que me costaba de las respuestas de Google y la IA.

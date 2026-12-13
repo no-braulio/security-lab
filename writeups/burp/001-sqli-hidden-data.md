@@ -21,10 +21,10 @@ Payload final en el parámetro de categoría: `'+OR+1=1--`
 Resultado: se listan todos los productos, incluidos los marcados como no visibles. Lab resuelto.
 
 ## Causa raíz
-La aplicación concatena directamente lo que viene en `category` dentro de la consulta SQL, sin separarlo de los datos. Por eso mi `'` rompe la cadena y `OR 1=1` cambia la lógica del `WHERE`.
+_(Lo lleno yo con mis palabras, tras la explicación de la semana.)_
 
 ## Cómo se corrige
-Usar **consultas parametrizadas** (prepared statements): el valor de la categoría viaja como dato, nunca como parte del texto SQL. Complementar con validación de entrada y mínimos privilegios en la base de datos.
+_(Lo lleno yo con mis palabras, tras la explicación de la semana.)_
 
 ## Qué aprendí
 Entender *por qué* funciona (la comilla cierra la cadena, `--` comenta, `OR 1=1` fuerza TRUE) vale más que copiar el payload. Puedo explicarlo paso a paso sin inferir nada, que es justo lo que me costaba de las respuestas de Google y la IA.

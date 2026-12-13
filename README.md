@@ -22,7 +22,8 @@ escrito. Acceder a un sistema sin autorización es delito.
 
 | Carpeta / archivo | Qué contiene |
 | --- | --- |
-| `writeups/` | Un archivo por reto resuelto: qué era, cómo lo rompí y, sobre todo, **cómo se corrige** |
+| `writeups/burp/` | Retos resueltos con Burp / PortSwigger Academy |
+| `writeups/juice-shop/` | Retos resueltos en OWASP Juice Shop |
 | `tools/` | Scripts propios (ej. `prediag.py`, pre-diagnóstico pasivo de un sitio) |
 | `reports/` | Informes tipo cliente (versiones demo, con datos reales tapados) |
 | `bitácora.md` | Registro diario: fecha · qué hice · minutos · una cosa que aprendí |
@@ -43,14 +44,21 @@ escrito. Acceder a un sistema sin autorización es delito.
 
 ## 📝 Índice de write-ups
 
-1. [SQL injection: retrieval of hidden data](writeups/001-sqli-hidden-data.md)
+**Burp / PortSwigger**
+1. [SQL injection: retrieval of hidden data](writeups/burp/001-sqli-hidden-data.md)
+2. [SQL injection: login bypass](writeups/burp/002-sql-login-bypass.md)
+3. [XSS: reflected, stored y DOM](writeups/burp/003-xss-reflected-stored-dom.md)
+
+**OWASP Juice Shop**
+1. [Score Board](writeups/juice-shop/001-score-board.md)
+2. [Retos de 1 estrella](writeups/juice-shop/002-retos-1-estrella.md)
 
 ---
 
-## 📈 Progreso
+## 📈 Progreso (al 13/12/2026)
 
-- PortSwigger Web Security Academy: 1 lab
-- OWASP Juice Shop: 0 retos
+- PortSwigger Web Security Academy: 5 labs
+- OWASP Juice Shop: ~6 retos
 - Herramientas propias: 0
 
 _(Actualizo estos números cada domingo.)_

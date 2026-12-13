@@ -19,10 +19,10 @@ Qué usé (Burp, sqlmap, navegador, etc.).
 Captura, URL del payload, o línea de salida que prueba que funcionó.
 
 ## Causa raíz
-Por qué la aplicación era vulnerable (el error de fondo).
+_(Lo lleno yo con mis palabras, tras la explicación semanal de Claude.)_
 
 ## Cómo se corrige
-Qué tendría que cambiar el desarrollador para cerrar la falla.
+_(Lo lleno yo con mis palabras, tras la explicación semanal de Claude.)_
 
 ## Qué aprendí
 Una o dos frases con lo que me llevo.

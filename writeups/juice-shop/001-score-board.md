@@ -15,7 +15,6 @@ El mismo scoreboard me marca que ya completé ese reto, además de otro que real
 ## Causa raíz
 Lo único vulnerable es dejar los directorios expuestos para que se puedan ver, esos de todos modos con un ataque de diccionario se podría ir forzando, pero si está oculto de primeras, entonces también debería de ocultarse en el código
 ## Cómo se corrige
-ESTO QUEDA PENDIENTE AÚN NO LO HAGO, quiero pensar que tengo que modificar el código para hacerlo seguro el acceso al scoreboard, o corregir que no se encuentre si es quiero que aparezca.
-
+Habría que corregir el acceso del lado del servidor, ocultar no sirve de mucho, pues como en este ejercicio, se puede encontrar
 ## Qué aprendí
 El código .js de las páginas web puede dar muchísima información pero aún no logro identificar información relevante del código sin la ayuda de la IA.

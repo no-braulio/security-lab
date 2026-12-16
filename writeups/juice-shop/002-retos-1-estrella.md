@@ -13,3 +13,5 @@ Mandé primero 10 y la página si acepta ese feedback, así que mandé cer0 estr
 lo que le seguía (legal.md) y accedí a una especia de espacio donde se veían muchísimos archivos, entre ellos algunos de malware
 presuntamente, y uno de ellos era una orden que decía explícitamente que era un documento confidencial
 5. Me parece tengo bug el reto de encontrar el aviso de privacidad, pero por ahora ya lo hice
+6. <iframe src="javascript:alert(`xss`)"> este reto era sencillo, al menos por lo que ya se, pues al usar la barra de búsqueda de la tienda, 
+se ve algo como search?q=mango, por lo que, al igual que los XSS, el texto se ingresa a la línea del código, permitiendo ingresar comandos

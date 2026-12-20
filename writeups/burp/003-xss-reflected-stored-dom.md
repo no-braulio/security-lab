@@ -9,7 +9,7 @@ Ver los distintos tipos de ataques XSS y sus implicaciones
 Burp Suite, navegador
 ## Pasos
 1. Para Reflected XSS, en la barra de búsqueda traté de ingresar texto como '--, "Texto", pero no sucedía nada relevante
-2. Como no pasaba nada, me ayudé de la IA y me dijo que para llamar una instrucción Java, había que poner <script> Texto </script>, así, en un espacio donde se espera haya HTML, se le pide una instrucción en Java
+2. Como no pasaba nada, me ayudé de la IA y me dijo que para llamar una instrucción JavaScript, había que poner <script> Texto </script>, así, en un espacio donde se espera haya HTML, se le pide una instrucción en JavaScript
 3. Al ingresar, se te marca error y no carga la página
   
 1. Para Stored XSS, en la barra de poner comentarios lo que hice fue introducir texto y con Burp interceptar la solicitus. Vi que era POST
@@ -23,7 +23,7 @@ Burp Suite, navegador
 ## Evidencia
 Ambos resueltos, así dice Burp
 ## Causa raíz
-Para ambos es que en apartados donde se espera texto plano, insertar una solicitud Java
+Para ambos es que en apartados donde se espera texto plano, insertar una solicitud JavaScript
 ## Cómo se corrige
 Evitando que el texto se inserte en el código y mejor haciendo que el texto sea de consulta y limitando ciertos caracteres como <>
 

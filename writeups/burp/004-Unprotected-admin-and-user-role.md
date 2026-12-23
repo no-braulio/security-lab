@@ -34,11 +34,9 @@ Unprotected admin functionality with unpredictable URL:    adminPanelTag.setAttr
 User role controlled by request parameter: se había que poner true en el apartado de Admin=false
 
 ## Causa raíz
-_(Lo lleno yo con mis palabras, tras la explicación semanal de Claude.)_
-
+Ocultar algo no es lo mismo que bloquear algo
 ## Cómo se corrige
-_(Lo lleno yo con mis palabras, tras la explicación semanal de Claude.)_
-
+No depender de ocultar algo en el navegador para que se oculte, pues con explotación es posible encontrar la puerta trasera. Mejor bloquear o solicitar acceso a la información sensible
 ## Qué aprendí
 Ya pude resolver un laboratorio por mi cuenta por primera vez, y estoy planeando la estructura que tendrá mi script. Estos 4 laboratorios
 son para ver las vulnerabilidades de escalar privilegios como administrador de distintas maneras (completar con la explicación de causa

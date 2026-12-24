@@ -15,4 +15,4 @@ presuntamente, y uno de ellos era una orden que decía explícitamente que era u
 5. Me parece tengo bug el reto de encontrar el aviso de privacidad, pero por ahora ya lo hice
 6. <iframe src="javascript:alert(`xss`)"> este reto era sencillo, al menos por lo que ya se, pues al usar la barra de búsqueda de la tienda, 
 se ve algo como search?q=mango, por lo que, al igual que los XSS, el texto se ingresa a la línea del código, permitiendo ingresar comandos
-7- Web3 Sandbox. La pista que te da la misma página es que es igual de fácil de encontrar que el score board, así que en inspeccionar elemento se busca en main.js web3 hasta encontrar coincidencias, así como sandbox, y se encuentra /web3-sandbox, donde ya deja mandar etherium, aunque yo no logré eso pero si me marcó como resuelto el laboratorio
+7. Web3 Sandbox. La pista que te da la misma página es que es igual de fácil de encontrar que el score board, así que en inspeccionar elemento se busca en main.js web3 hasta encontrar coincidencias, así como sandbox, y se encuentra /web3-sandbox, donde ya deja mandar etherium, aunque yo no logré eso pero si me marcó como resuelto el laboratorio

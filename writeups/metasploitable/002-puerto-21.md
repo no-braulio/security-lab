@@ -45,7 +45,7 @@ Imagen 5. M2 apagándose:
 <img width="729" height="410" alt="Metasploitable apagándose" src="https://github.com/user-attachments/assets/21fe9f2e-b33f-4f02-87e0-65c31cff1134" />
 
 ## Causa raíz
-_(Lo lleno yo con mis palabras, tras la explicación semanal.)_
+No es posible un *bind Shell* debido a que Ubuntu no permite una conexión de regreso
 
 ## Cómo se corrige / mitigación
 - Mantener los servicios **actualizados**: vsftpd 2.3.4 es el ejemplo perfecto de una versión que nunca debería estar en producción.

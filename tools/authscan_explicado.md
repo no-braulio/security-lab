@@ -41,6 +41,7 @@ en la bitácora.
 | `mask.py` | Si el escáner encuentra una llave o contraseña, la devuelve censurada en el reporte: `****` (4 asteriscos al inicio y al final), o totalmente censurada si mide menos de 12 caracteres. |
 | `findings.py` | Maneja los hallazgos (identificador, nivel de confianza y evidencia). Trabaja con funciones que invocan listas y código ya almacenado. |
 | `scope.py` | Carga y valida el archivo de alcance (*scope*): comprueba que el objetivo esté autorizado y dentro del horario permitido. |
+| `baseline.py` | Solicita 2 rutas completamente aleatorias, que claramente no existen, para guardar la respuesta y establecer la línea base de páginas que no existen, evitando falsos positivos con 200 OK que aparecen por defecto. |
 
 > El análisis se detuvo aquí; se continuará con el resto de los archivos.
 

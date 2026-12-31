@@ -25,7 +25,7 @@ escrito. Acceder a un sistema sin autorización es delito.
 | `writeups/burp/` | Retos resueltos con Burp / PortSwigger Academy |
 | `writeups/juice-shop/` | Retos resueltos en OWASP Juice Shop |
 | `writeups/metasploitable/` | Prácticas de explotación en Metasploitable |
-| `tools/` | Scripts propios (ej. `prediag.py`, pre-diagnóstico pasivo de un sitio) |
+| `tools/` | Mis scripts propios y su explicación (ej. `authscan_explicado.md`) |
 | `reports/` | Informes tipo cliente (versiones demo, con datos reales tapados) |
 | `bitácora.md` | Registro diario: fecha · qué hice · minutos · una cosa que aprendí |
 | `plantilla_writeup.md` | Plantilla base para cada write-up |
@@ -50,21 +50,24 @@ escrito. Acceder a un sistema sin autorización es delito.
 2. [SQL injection: login bypass](writeups/burp/002-sql-login-bypass.md)
 3. [XSS: reflected, stored y DOM](writeups/burp/003-xss-reflected-stored-dom.md)
 4. [Control de acceso: admin y user role](writeups/burp/004-Unprotected-admin-and-user-role.md)
+5. [SSRF básico](writeups/burp/005-ssrf-basic.md)
 
 **OWASP Juice Shop**
 1. [Score Board](writeups/juice-shop/001-score-board.md)
 2. [Retos de 1 estrella](writeups/juice-shop/002-retos-1-estrella.md)
+3. [Retos de 2 estrellas](writeups/juice-shop/003-retos-2-estrellas.md)
 
 **Metasploitable**
 1. [Instalación](writeups/metasploitable/001-instalacion.md)
+2. [Puerto 21 — vsftpd 2.3.4 (root)](writeups/metasploitable/002-puerto-21.md)
 
 ---
 
-## 📈 Progreso (al 20/12/2026)
+## 📈 Progreso (al 31/12/2026)
 
-- PortSwigger Web Security Academy: 8 labs
-- OWASP Juice Shop: ~6 retos
-- Metasploitable: entorno montado, explotación en curso
-- Herramientas propias: 1 en desarrollo (authscan)
+- PortSwigger Web Security Academy: 9 labs (SQLi, XSS, control de acceso, SSRF)
+- OWASP Juice Shop: ~8 retos (1 y 2 estrellas)
+- Metasploitable: root conseguido (vsftpd 2.3.4, de forma manual)
+- Herramientas propias: authscan (hecho; explicación en curso)
 
 _(Actualizo estos números cada domingo.)_
